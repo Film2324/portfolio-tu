@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - นาย ธีรภัทร อนันต์ประเสริฐ</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --g:#00A86B; --gd:#007a4d; --y:#FFD54F; --o:#FF7043; --b:#42A5F5; --p:#AB47BC; }
+* {margin:0;padding:0;box-sizing:border-box;}
+body {font-family:'Sarabun',sans-serif;background:#f5fff8;color:#222;line-height:1.75;}
+.geo {position:absolute;pointer-events:none;z-index:0;}
+.circle {border-radius:50%;}
+.star {clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);}
+
+.hero {min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 5%;background:linear-gradient(135deg,#00A86B,#4CAF50,#FFD54F,#FF8A65,#42A5F5);position:relative;overflow:hidden;color:white;text-align:center;}
+.hero .c1 {width:320px;height:320px;background:rgba(255,255,255,.18);top:-100px;left:-80px;}
+.hero .c2 {width:200px;height:200px;background:rgba(255,215,0,.25);bottom:-30px;right:5%;}
+.hero .s1 {background:#FFD54F;top:10%;left:6%;width:45px;height:45px;}
+.hero .s2 {background:#FF7043;bottom:12%;right:8%;width:35px;height:35px;}
+.hero-inner {position:relative;z-index:2;max-width:750px;}
+.hero h1 {font-family:'Prompt';font-size:5.5rem;font-weight:700;text-shadow:4px 4px 0 rgba(0,0,0,.12);margin:8px 0;}
+.badge {background:white;color:var(--gd);padding:10px 26px;border-radius:50px;font-weight:700;display:inline-block;margin-bottom:10px;}
+.hero-photo {margin:18px auto;width:240px;}
+.hero-photo img {width:100%;border-radius:50%;border:10px solid white;box-shadow:0 15px 40px rgba(0,0,0,.3);}
+.school {background:rgba(255,255,255,.25);backdrop-filter:blur(6px);padding:18px 24px;border-radius:20px;margin-top:14px;border:2px solid rgba(255,255,255,.3);}
+.logo {position:absolute;top:18px;right:20px;width:90px;height:90px;border-radius:50%;border:5px solid white;background:white;z-index:3;}
+
+section {padding:80px 5%;max-width:1200px;margin:0 auto;position:relative;}
+.section-title {font-family:'Prompt';font-size:2.4rem;text-align:center;margin-bottom:40px;position:relative;z-index:1;}
+.section-title::after {content:'';display:block;width:80px;height:6px;background:linear-gradient(to right,var(--y),var(--o),var(--b));margin:12px auto 0;border-radius:3px;}
+
+.card {background:white;border-radius:22px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.08);position:relative;z-index:1;}
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+
+.media {display:flex;gap:24px;background:white;border-radius:22px;overflow:hidden;box-shadow:0 10px 35px rgba(0,0,0,.1);margin-bottom:30px;align-items:center;position:relative;z-index:1;}
+.media img {width:42%;min-height:260px;object-fit:cover;}
+.media-text {padding:26px;flex:1;}
+.media-text h3 {color:var(--g);font-family:'Prompt';font-size:1.35rem;margin-bottom:8px;}
+.media-text a {display:inline-block;margin-top:10px;background:linear-gradient(135deg,var(--g),#4CAF50);color:white;padding:10px 20px;border-radius:50px;text-decoration:none;font-weight:600;}
+
+#about {background:linear-gradient(180deg,#e8f5e9,#fff8e1);}
+#edu {background:linear-gradient(180deg,#fff8e1,#e3f2fd);}
+#sop {background:linear-gradient(180deg,#e3f2fd,#f3e5f5);}
+#act {background:linear-gradient(180deg,#f3e5f5,#fff3e0);}
+#proj {background:linear-gradient(180deg,#fff3e0,#e8f5e9);}
+#cert {background:linear-gradient(180deg,#e8f5e9,#e3f2fd);}
+#contact {background:linear-gradient(180deg,#e3f2fd,#fff8e1);}
+
+.animate {opacity:0;transform:translateY(25px);transition:.6s ease;}
+.animate.visible {opacity:1;transform:none;}
+
+footer {background:linear-gradient(135deg,var(--gd),#00695c);color:white;text-align:center;padding:45px 20px;}
+@media(max-width:800px){.hero h1{font-size:3.2rem;}.media{flex-direction:column;}.media img{width:100%;height:220px;}.logo{width:70px;height:70px;}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="geo circle c1"></div><div class="geo circle c2"></div>
+  <div class="geo star s1"></div><div class="geo star s2"></div>
+  <img class="logo" src="images/logo.png" alt="โลโก้ธรรมศาสตร์">
+  <div class="hero-inner">
+    <div class="badge">แฟ้มสะสมผลงาน</div>
+    <h1>portfolio</h1>
+    <p style="font-size:1.3rem;">แผนการเรียน ศิลป-คำนวณ</p>
+    <div class="hero-photo"><img src="images/portrait.png" alt="ธีรภัทร"></div>
+    <h2 style="font-size:1.9rem;margin:10px 0;">นาย ธีรภัทร อนันต์ประเสริฐ</h2>
+    <div class="school">โรงเรียนสาธิตมหาวิทยาลัยราชภัฏวไลยอลงกรณ์ในพระบรมราชูปถัมภ์<br><strong>มหาวิทยาลัยธรรมศาสตร์</strong><br>คณะวิทยาศาสตร์และเทคโนโลยี<br>วท.บ. สาขาวิชาวิทยาการคอมพิวเตอร์</div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title animate" style="color:var(--gd);">ข้อมูลส่วนตัว</h2>
+  <div class="grid">
+    <div class="card animate" style="border-top:6px solid var(--g);">
+      <h3 style="color:var(--g);margin-bottom:10px;">ข้อมูลส่วนตัว</h3>
+      <p><strong>ชื่อ-สกุล:</strong> นาย ธีรภัทร อนันต์ประเสริฐ</p>
+      <p><strong>Name:</strong> Teerapat Ananprasert</p>
+      <p><strong>ชื่อเล่น:</strong> ฟิล์ม</p>
+      <p><strong>วันเกิด:</strong> 16 มีนาคม 2552 (อายุ 17 ปี)</p>
+      <p><strong>เชื้อชาติ / สัญชาติ:</strong> ไทย</p>
+      <p><strong>ศาสนา:</strong> พุทธ</p>
+    </div>
+    <div class="card animate" style="border-top:6px solid var(--o);">
+      <h3 style="color:var(--o);margin-bottom:10px;">ข้อมูลครอบครัว</h3>
+      <p><strong>บิดา:</strong> วีระศักดิ์ อนันต์ประเสริฐ<br>ธุรกิจส่วนตัว | 081-697-8018</p>
+      <p style="margin-top:8px;"><strong>มารดา:</strong> นัทรมณฑ์ ก้อนจันทร์<br>ธุรกิจส่วนตัว | 085-143-6066 / 085-130-5565</p>
+      <p style="margin-top:8px;">น้อง อายุ 22 ปี นักศึกษา | 098-313-8770</p>
+    </div>
+    <div class="card animate" style="border-top:6px solid var(--b);">
+      <img src="images/portrait.png" style="width:100%;border-radius:12px;margin-bottom:10px;">
+      <h3 style="color:var(--b);">ความสามารถพิเศษ</h3>
+      <ul style="margin:8px 0 0 18px;"><li>IT / เขียนโค้ด / ใช้ AI</li><li>โปรแกรมตัดต่อและกราฟิก</li><li>การสื่อสารและการหาข้อมูล</li></ul>
+    </div>
+  </div>
+  <div class="card animate" style="text-align:center;margin-top:18px;border-top:6px solid var(--p);"><strong style="color:var(--p);">งานอดิเรก:</strong> ฟังเพลง • เล่นเกม • ดูหนัง/อนิเมะ • วาดรูป • ร้องเพลง • ถ่ายรูป</div>
+</section>
+
+<section id="edu">
+  <h2 class="section-title animate" style="color:var(--o);">ประวัติการศึกษา</h2>
+  <div class="card animate" style="border-left:8px solid var(--g);margin-bottom:16px;"><strong>โรงเรียนยิ่งยศอนุสรณ์</strong> — ประถม 1-6<br><span style="background:var(--g);color:white;padding:5px 16px;border-radius:50px;display:inline-block;margin-top:6px;">เกรดเฉลี่ยสะสม 3.50</span></div>
+  <div class="card animate" style="border-left:8px solid var(--y);margin-bottom:16px;"><strong>โรงเรียนสาธิตมหาวิทยาลัยราชภัฏวไลยอลงกรณ์</strong> — ม.ต้น 1-3<br><span style="background:var(--o);color:white;padding:5px 16px;border-radius:50px;display:inline-block;margin-top:6px;">เกรดเฉลี่ยสะสม 3.00</span></div>
+  <div class="card animate" style="border-left:8px solid var(--b);"><strong>โรงเรียนสาธิตมหาวิทยาลัยราชภัฏวไลยอลงกรณ์</strong> — ม.ปลาย 4-6<br><span style="background:var(--b);color:white;padding:5px 16px;border-radius:50px;display:inline-block;margin-top:6px;">เกรดเฉลี่ยสะสม 3.15</span></div>
+</section>
+
+<section id="sop">
+  <h2 class="section-title animate" style="color:var(--p);">Statement of Purpose</h2>
+  <div class="card animate" style="border-top:8px solid var(--p);">
+    <h3 style="color:var(--g);margin-bottom:14px;font-family:'Prompt';">คณะวิทยาศาสตร์และเทคโนโลยี วท.บ. สาขาวิชาวิทยาการคอมพิวเตอร์</h3>
+    <p style="margin-bottom:14px;">ผมเป็นนักเรียนชั้นมัธยมศึกษาปีที่ 6 ที่มีความสนใจเกี่ยวกับคอมพิวเตอร์ตั้งแต่เด็ก ผมต้องยอมรับเลยว่าผมเป็นคนที่ค่อนข้างติดเกมเป็นอย่างมาก ถึงขั้นที่แม่ของผมยึดโทรศัพท์บ่อยครั้ง แต่มีสัญลักษณ์ของผมกลับกัน มันทำให้ผมรู้สึกสนใจเกี่ยวกับการสร้างสิ่งต่างๆ ด้วยโค้ดได้ พอผมได้เรียนรู้เกี่ยวกับโค้ดมากขึ้น ทำให้ผมรู้สึกว่าสงสัยมากในช่วงแรกๆ แต่การสงสัยครั้งนั้นได้ทำให้ผมเรียนรู้มากขึ้นเกี่ยวกับโค้ด ทั้งการหาข้อมูลแก้ปัญหา ความสงสัย การเป็นความชอบของผมที่สนุกกับการได้แก้ไขปัญหา อีกทั้งผมเป็นคนที่มีความพยายามอย่างมาก เพราะตอนเด็กผมอยากได้ของชิ้นใหม่ในเกม ผมจะพยายามมาก ดูเหมือนจะเป็นเหตุผลอันน้อยนิดนี้ แต่กลับทำให้ผมรู้ว่าตัวเองเป็นคนพยายามและอดทนมากแค่ไหน</p>
+    <p style="margin-bottom:14px;">เหตุผลที่ผมเลือกศึกษาต่อในมหาวิทยาลัยธรรมศาสตร์ เพราะผมชอบความเสรีของมหาวิทยาลัยนี้เป็นอย่างมาก และเปิดโอกาสให้นักศึกษาได้เรียนรู้และพัฒนาทักษะและประสบการณ์อย่างเปิดกว้าง ผมได้มา Open House ทั้งตอนม.5 ผมรู้สึกชอบบรรยากาศภายในมหาวิทยาลัยมาก ผมรู้สึกถึงความอบอุ่น ความพยายามของทุกคนในงาน รุ่นพี่ที่ให้คำปรึกษาอย่างดี ทำให้ผมเริ่มสนใจมหาวิทยาลัยนี้มากขึ้น และรับรู้ได้เลยว่ามหาวิทยาลัยแห่งนี้เป็นประตูสู่การเรียนรู้ครั้งใหญ่ของผม</p>
+    <p style="margin-bottom:14px;">จากความสนใจของผมที่ผ่านมา ผมถึงมีความตั้งใจที่จะเข้าศึกษาต่อในคณะวิทยาศาสตร์และเทคโนโลยี วท.บ. สาขาวิชาวิทยาการคอมพิวเตอร์ เพราะผมเชื่อว่าสาขานี้จะทำให้ผมได้เรียนรู้ในสิ่งที่ผมสนใจ และสามารถนำไปพัฒนาต่อได้อย่างเต็มที่ ผมพร้อมตั้งใจเรียน ฝึกฝนทักษะและประสบการณ์ใหม่ๆ จากมหาวิทยาลัยแห่งนี้ เพื่อเตรียมความพร้อมสำหรับการเข้าร่วมมหาวิทยาลัย</p>
+    <p>ในอนาคต ผมอยากนำความรู้ด้านวิทยาการคอมพิวเตอร์มาใช้ประกอบอาชีพให้มั่นคง เพื่อช่วยเหลือครอบครัว และนำความรู้ทักษะที่ได้รับมาสร้างประโยชน์ให้กับตนเองและผู้อื่น ผมหวังว่าการได้ศึกษาต่อมหาวิทยาลัยธรรมศาสตร์จะเป็นประตูสำคัญให้ผมได้ทั้งความรู้ ประสบการณ์ ความสามารถ พร้อมกับเติบโตเป็นบุคคลที่มีคุณภาพและภาคภูมิใจในเส้นทางที่เลือก</p>
+  </div>
+</section>
+
+<section id="act">
+  <h2 class="section-title animate" style="color:var(--o);">กิจกรรมที่เข้าร่วมทั้งหมด</h2>
+
+  <div class="media animate">
+    <img src="images/teacher.png" alt="วันไหว้ครู">
+    <div class="media-text">
+      <h3>กิจกรรมวันไหว้ครู ปี 2567</h3>
+      <p>ได้เป็นตัวแทนของห้องในการถือพานไหว้ครู ร่วมจัดทำและถือพานดอกไม้ธูปเทียนเพื่อแสดงความเคารพครูอาจารย์</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/mathcamp1.png" alt="ค่ายคณิต">
+    <div class="media-text">
+      <h3>กิจกรรมค่ายคณิต 3 วัน 2 คืน</h3>
+      <p>เข้าร่วมกิจกรรมค่ายคณิตและจิตอาสา ทำหน้าที่กวาดใบไม้ตามพื้นที่ของโรงเรียน และทาสีของเล่นต่างๆ เข้าร่วมกิจกรรมเขียนปักกี๊กร้อยเป็นรูปทรงเรขาคณิต และวาด Mind Map สิ่งที่เคยเรียนมาทั้งหมดของวิชาคณิตศาสตร์</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/sports.png" alt="กีฬาสี">
+    <div class="media-text">
+      <h3>กิจกรรมกีฬาสี ปี 2568</h3>
+      <p>เข้าร่วมงานในฐานะคนเดินขบวนและนักกีฬา บทบาทเป็นสมเด็จพระเจ้าตากสินมหาราชของขบวนสีแสด</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/is1.png" alt="โครงงานพลาสติกชีวภาพ">
+    <div class="media-text">
+      <h3>IS PROJECT: Biodegradable Plastic</h3>
+      <p>โครงงานรายวิชาชีววิทยาเรื่องพลาสติกชีวภาพ รับผิดชอบฝ่ายจัดทำชิ้นงานและผู้ร่วมนำเสนอ เพื่อเปลี่ยนแนวคิดทางทฤษฎีให้เป็นรูปธรรม ทำงานร่วมกับสมาชิกกลุ่มตั้งแต่การวางแผนทดลอง คัดเลือกวัสดุ ลงมือผลิตชิ้นงานจริง ทดสอบประสิทธิภาพและปรับปรุงแก้ไข อีกทั้งไฟล์ผลงานทำเองทั้งหมด</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/mathday.png" alt="วันคณิตศาสตร์">
+    <div class="media-text">
+      <h3>กิจกรรมวันคณิตศาสตร์</h3>
+      <p>เข้าร่วมกิจกรรมวันคณิตศาสตร์โดยร่วมมือกับเพื่อนๆ ในการวางแผนและเปิดบูธขายสินค้า ฝึกทักษะการขาย การสื่อสารกับลูกค้า และการคิดเงินคำนวณกำไรจากการขายของจริง</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/police.png" alt="กิจกรรมกับเจ้าหน้าที่ตำรวจ">
+    <div class="media-text">
+      <h3>กิจกรรมส่งเสริมทักษะชีวิตและความรู้ด้านกฎหมาย</h3>
+      <p>เข้าร่วมกิจกรรมฟังคำบรรยายจากเจ้าหน้าที่ตำรวจเกี่ยวกับการเสริมสร้างทักษะชีวิตและความรู้ด้านกฎหมายสำหรับนักเรียน</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/thai_day.png" alt="วันภาษาไทย">
+    <div class="media-text">
+      <h3>กิจกรรมวันสุนทรภู่ และวันภาษาไทยแห่งชาติ</h3>
+      <p>เข้าร่วมกิจกรรมวันสุนทรภู่และวันภาษาไทยแห่งชาติ ชมการแสดงและการประกวดแต่งกายชุดตามวรรณคดีไทย</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/cyber.png" alt="ความปลอดภัยทางไซเบอร์">
+    <div class="media-text">
+      <h3>กิจกรรมรู้เท่าทันความปลอดภัยทางไซเบอร์</h3>
+      <p>เข้าร่วมกิจกรรมให้ความรู้เรื่องความปลอดภัยทางไซเบอร์ เพื่อเรียนรู้การใช้งานอินเทอร์เน็ตอย่างปลอดภัย</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/craft.png" alt="กิจกรรมศิลปะ">
+    <div class="media-text">
+      <h3>กิจกรรมศิลปะและงานฝีมือ</h3>
+      <p>เข้าร่วมกิจกรรมสร้างสรรค์งานศิลปะและงานฝีมือร่วมกับเพื่อนๆ เพื่อพัฒนาทักษะการทำงานเป็นทีมและความคิดสร้างสรรค์</p>
+    </div>
+  </div>
+
+  <div class="media animate">
+    <img src="images/group_teacher.png" alt="ถ่ายภาพรวม">
+    <div class="media-text">
+      <h3>กิจกรรมร่วมกับครูอาจารย์</h3>
+      <p>ร่วมถ่ายภาพหมู่กับเพื่อนๆ และครูอาจารย์ในกิจกรรมของโรงเรียน</p>
+    </div>
+  </div>
+</section>
+
+<section id="proj">
+  <h2 class="section-title animate" style="color:var(--gd);">ผลงานส่วนตัว</h2>
+  <div class="media animate">
+    <img src="images/calc.png" alt="Calculator">
+    <div class="media-text">
+      <h3>Calculator Web Application</h3>
+      <p>การพัฒนาเว็บไซต์เครื่องคิดเลข เพื่อฝึกทักษะการเขียนโปรแกรมและการพัฒนาเว็บไซต์ โดยใช้ HTML, CSS และ JavaScript</p>
+      <a href="https://film2324.github.io/portfolio-tcas-70-film/" target="_blank">ดูผลงาน →</a>
+    </div>
+  </div>
+  <div class="media animate">
+    <img src="images/ai.png" alt="AI Chatbot">
+    <div class="media-text">
+      <h3>การพัฒนาระบบ AI ถาม-ตอบ (AI Chatbot)</h3>
+      <p>สร้างระบบปัญญาประดิษฐ์ที่สามารถโต้ตอบกับผู้ใช้งานผ่านข้อความ</p>
+      <a href="https://film2324.github.io/portfolio-tcas-70-ai/" target="_blank">ดูผลงาน →</a>
+    </div>
+  </div>
+  <div class="media animate">
+    <img src="images/todo.png" alt="To-Do List">
+    <div class="media-text">
+      <h3>To-Do List Web Application</h3>
+      <p>เว็บไซต์จัดการตารางงาน สามารถเพิ่ม แก้ไข และติดตามสถานะงานประจำวัน</p>
+      <a href="https://film2324.github.io/portfolio-my-plan/" target="_blank">ดูผลงาน →</a>
+    </div>
+  </div>
+  <div class="media animate">
+    <img src="images/food.png" alt="Food Info">
+    <div class="media-text">
+      <h3>เว็บไซต์ค้นหาข้อมูลอาหาร และโภชนาการ</h3>
+      <p>เว็บไซต์สำหรับค้นหาและตรวจสอบข้อมูลทางโภชนาการของอาหาร</p>
+      <a href="https://film2324.github.io/portfolio-food-plan/" target="_blank">ดูผลงาน →</a>
+    </div>
+  </div>
+  <div class="media animate">
+    <img src="images/analytics.png" alt="AI Learning Analytics">
+    <div class="media-text">
+      <h3>AI Learning Analytics</h3>
+      <p>พัฒนาระบบ AI Learning Analytics สำหรับวิเคราะห์ผลการเรียน</p>
+      <a href="https://film2324.github.io/portfolio-myplan/" target="_blank">ดูผลงาน →</a>
+    </div>
+  </div>
+</section>
+
+<section id="cert">
+  <h2 class="section-title animate" style="color:var(--b);">เกียรติบัตร และประสบการณ์</h2>
+  <div class="media animate">
+    <img src="images/cert1.png" alt="เกียรติบัตรวาดภาพ">
+    <div class="media-text">
+      <h3>เกียรติบัตรการแข่งขันวาดภาพ</h3>
+      <p>ได้เข้าร่วมการแข่งขันวาดภาพระบายสี ระดับชั้นมัธยมศึกษาปีที่ 4 เนื่องในกิจกรรมวาระเทียนพระราช ปีการศึกษา 2567</p>
+    </div>
+  </div>
+  <div class="media animate">
+    <img src="images/cert2.png" alt="เกียรติบัตรการเงิน">
+    <div class="media-text">
+      <h3>เกียรติบัตรความรู้ทางการเงิน</h3>
+      <p>ได้เข้าร่วมการทดสอบวัดระดับความรู้ทางการเงินและการลงทุน Ready to Invest</p>
+      <h3 style="margin-top:16px;">ประสบการณ์ขายของออนไลน์</h3>
+      <p>มีประสบการณ์ขายของในแอปต่างๆ เช่น Shopee และ Facebook จัดส่งพัสดุเอง</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title animate" style="color:var(--gd);">ข้อมูลการติดต่อ</h2>
+  <div class="grid">
+    <div class="card animate" style="text-align:center;border-top:6px solid var(--g);"><strong style="color:var(--g);">โทรศัพท์</strong><br>065-913-0300</div>
+    <div class="card animate" style="text-align:center;border-top:6px solid var(--o);"><strong style="color:var(--o);">อีเมล</strong><br>filmtoy123@gmail.com</div>
+    <div class="card animate" style="text-align:center;border-top:6px solid var(--b);"><strong style="color:var(--b);">Line ID</strong><br>filmqwe2324</div>
+    <div class="card animate" style="text-align:center;border-top:6px solid var(--p);"><strong style="color:var(--p);">ที่อยู่</strong><br>9/685 จ.ปทุมธานี อ.คลองหลวง ต.คลองหนึ่ง 12120</div>
+  </div>
+</section>
+
+<footer>
+  <p style="font-size:1.25rem;font-weight:600;">Portfolio ของ นาย ธีรภัทร อนันต์ประเสริฐ (ฟิล์ม)</p>
+  <p style="margin-top:10px;">มหาวิทยาลัยธรรมศาสตร์ • คณะวิทยาศาสตร์และเทคโนโลยี • วิทยาการคอมพิวเตอร์</p>
+  <p style="margin-top:16px;opacity:.9;">© 2026 Teerapat Ananprasert</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, {threshold:0.1});
+document.querySelectorAll('.animate').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
